@@ -22,3 +22,17 @@ Inter 13–14px UI, 16–18px semibold headings; Manrope bold 24–28px branding
  └────────────────────────────────────────────────────────────┘
 ```
 Validate with actual screenshots and usability tests on Windows/macOS/Linux, including high-DPI and keyboard-only operation.
+
+## Visual references
+
+### Proposed dark interface
+
+![Unboxed dark GUI concept](images/gui-dark.svg)
+
+Illustrative mockup, not a running application screenshot. Values are examples.
+
+### Typography and brand palette
+
+![Typography and colour palette](images/typography-palette.svg)
+
+SVG uses named font families with fallbacks; actual rendering depends on installed fonts.
